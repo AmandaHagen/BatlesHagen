@@ -1,0 +1,14 @@
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\bin\Debug\net9.0\BatlesHagen.exe
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\bin\Debug\net9.0\BatlesHagen.deps.json
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\bin\Debug\net9.0\BatlesHagen.runtimeconfig.json
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\bin\Debug\net9.0\BatlesHagen.dll
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\bin\Debug\net9.0\BatlesHagen.pdb
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\obj\Debug\net9.0\BatlesHagen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\obj\Debug\net9.0\BatlesHagen.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\obj\Debug\net9.0\BatlesHagen.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\obj\Debug\net9.0\BatlesHagen.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\obj\Debug\net9.0\BatlesHagen.dll
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\obj\Debug\net9.0\refint\BatlesHagen.dll
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\obj\Debug\net9.0\BatlesHagen.pdb
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\obj\Debug\net9.0\BatlesHagen.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\DesafioAluraCSharp\DesafioAluraScreenSound\BatlesHagen\BatlesHagen\obj\Debug\net9.0\ref\BatlesHagen.dll
